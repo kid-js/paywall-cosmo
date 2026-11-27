@@ -3,7 +3,7 @@
 Экран paywall детской игры. Пользователь выбирает один из двух тарифов, нажимает кнопку подписки и видит экран успешной покупки. Платёжного SDK и реальных денег нет, покупка тестовая, запись о ней сохраняется в БД.
 
 - **Figma:** [Ссылка на макет](https://www.figma.com/design/j7pmbv9BPRpQzK5t2D3WME/Amaya?node-id=0-1&t=qLTnqBUERtPKJDAY-1)
-- **Демо:** [paywall-cosmo.onrender.com](https://paywall-cosmo.onrender.com/) (Возможно потребуется VPN для пользователей из РФ)
+- **Демо:** [paywall-cosmo.vercel.app](https://paywall-cosmo.vercel.app/) (Возможно потребуется VPN для пользователей из РФ)
 
 ## Технологии
 
@@ -43,11 +43,7 @@ Nuxt 4, Vue 3, TypeScript, `@libsql/client` (БД Turso), самохостящи
 
 ## Деплой
 
-**Render** (Web Service, Node, бесплатный план) + **Turso**. Render запускает Nuxt как обычный Node-сервер, поэтому работают server routes. Turso: SQLite-совместимая, подключается одним клиентом.
-
-Настройки сервиса: Build — `npm ci && npm run build`, Start — `node .output/server/index.mjs`. Переменные: `NUXT_DATABASE_URL`, `NUXT_DATABASE_AUTH_TOKEN`, `NODE_VERSION=24`, `NITRO_PRESET=render_com`.
-
-> Бесплатный сервис Render засыпает при простое, первый запрос после паузы может занять до минуты.
+**Vercel** (Web Service, Node, бесплатный план) + **Turso**.
 
 ## Что упрощено и не сделано
 
